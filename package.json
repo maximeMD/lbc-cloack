@@ -1,0 +1,17 @@
+{
+  "name": "lbc-cloack",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "scrape": "tsx scrape_lbc.ts"
+  },
+  "dependencies": {
+    "cloakbrowser": "latest",
+    "playwright-core": "latest"
+  },
+  "devDependencies": {
+    "tsx": "latest",
+    "typescript": "latest",
+    "@types/node": "latest"
+  }
+}
